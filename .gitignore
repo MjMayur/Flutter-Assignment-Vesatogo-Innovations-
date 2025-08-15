@@ -1,0 +1,51 @@
+# Miscellaneous
+*.class
+*.lock
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+
+# Flutter/Dart/Pub
+**/doc/api/
+.dart_tool/
+.flutter-plugins
+.packages
+.pub/
+build/
+flutter_assets/
+app.*.iml
+*.freezed.dart
+*.g.dart
+
+# Android
+android/app/build/
+android/.gradle/
+android/captures/
+android/gradle-wrapper.jar
+!android/gradle/wrapper/gradle-wrapper.jar
+/android/gradlew.bat
+/android/local.properties
+
+# iOS
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/.generated/
+ios/Flutter/.last_build_id
+ios/Pods/
+ios/Runner/GeneratedPluginRegistrant.*
+
+# Visual Studio Code
+.vscode/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Exceptions
+!android/build.gradle
+!android/app/src/main/
